@@ -1,0 +1,3 @@
+# Copy to config.local.toml and set the folder that holds your own university files.
+[local]
+university_root = 'D:\Universidad'

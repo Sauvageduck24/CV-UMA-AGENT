@@ -1,0 +1,14 @@
+config.local.toml
+CLAUDE.local.md
+.claude/settings.local.json
+.env
+.env.*
+*.dpapi
+*.sqlite*
+*.pem
+*.key
+downloads/
+workspace/
+private/
+__pycache__/
+.pytest_cache/
